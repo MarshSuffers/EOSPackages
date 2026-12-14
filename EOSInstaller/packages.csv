@@ -1,0 +1,3 @@
+Package,Installed,Link,Command,Conflicts,Dependencies
+Krita,True,https://archlinux.org/packages/extra/x86_64/krita/, sudo Pacman -S krita, None, None
+Steam,False,https://wiki.archlinux.org/title/Steam, sudo Pacman -S steam, Nvidia Drivers, Lib32 Nvidia Utils
